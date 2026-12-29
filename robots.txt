@@ -1,0 +1,5 @@
+# The projects published under this address each have their own site map.
+User-agent: *
+Allow: /
+
+Sitemap: https://byloth.github.io/124spider-infotainment/sitemap.xml
